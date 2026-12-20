@@ -1,0 +1,14 @@
+.gradle/
+build/
+app/build/
+app/release/
+local.properties
+.idea/
+*.iml
+.DS_Store
+captures/
+.kotlin/
+# chaves de assinatura: NUNCA publicar
+*.jks
+*.keystore
+keystore.properties

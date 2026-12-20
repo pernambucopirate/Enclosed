@@ -1,0 +1,16 @@
+<p>O <b>Enclosed</b> bloqueia os apps e sites que roubam seu tempo — e torna os bloqueios difíceis de desfazer num impulso.</p>
+<p><b>Nada sai do aparelho:</b> sem permissão de Internet, sem anúncios, sem rastreamento, sem conta.</p>
+<ul>
+<li><b>Regras</b>: limite diário de tempo (somado ou por app), limite de aberturas por dia e períodos de bloqueio, combinados como quiser.</li>
+<li><b>Sites</b>: bloqueia os sites dos apps bloqueados e qualquer endereço que você adicionar no Chrome, Firefox, Edge, Brave, Opera, Samsung Internet, DuckDuckGo e Vivaldi.</li>
+<li><b>Pausa antes de abrir</b>: contagem regressiva com respiração antes de apps que distraem.</li>
+<li><b>Objetivos de uso</b>: veja quanto do tempo no ChatGPT ou YouTube foi estudando, trabalhando ou passando o tempo.</li>
+<li><b>Foco agora</b> e bloco nas Configurações rápidas.</li>
+<li><b>Fique Fora do Celular</b>: trava tudo menos chamadas e até 3 apps, com cronômetro fixo.</li>
+<li><b>Estatísticas</b>: tempo de tela real, desbloqueios, bloqueios, gráfico de 7 dias, meta diária e sequência.</li>
+<li><b>Notificações escondidas</b> dos apps bloqueados até o fim do bloqueio.</li>
+<li><b>Modo Rígido</b>: as regras só ficam mais restritas e telas que poderiam desligar o Enclosed são fechadas.</li>
+<li>Modo <b>Device Owner</b> opcional para blindagem máxima.</li>
+<li>Disponível em português, inglês, espanhol, chinês, hindi, francês, árabe, bengali, russo e urdu.</li>
+</ul>
+<p>O Enclosed usa o serviço de Acessibilidade apenas para detectar o app em primeiro plano, ler a barra de endereço dos navegadores suportados para bloquear os sites escolhidos e proteger suas configurações no Modo Rígido. Esses dados nunca são guardados nem enviados.</p>

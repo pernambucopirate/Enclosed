@@ -1,0 +1,6 @@
+First public release.
+• New name: Enclosed. Free software under GPLv3.
+• Interface in 10 languages with an in-app language picker.
+• Works on Android 7.0+ and adapts to tablets, foldables and landscape.
+• Welcome screen with a privacy summary.
+• Donation section in the Protection tab.

@@ -1,0 +1,16 @@
+<p><b>Enclosed</b> blocks the apps and websites that steal your time — and makes the blocks hard to undo on impulse.</p>
+<p><b>Nothing leaves your device:</b> no Internet permission, no ads, no analytics, no account.</p>
+<ul>
+<li><b>Rules</b>: daily time limits (shared or per app), daily open limits and blocking periods, combined as you like.</li>
+<li><b>Websites</b>: blocks the websites of blocked apps and any address you add in Chrome, Firefox, Edge, Brave, Opera, Samsung Internet, DuckDuckGo and Vivaldi.</li>
+<li><b>Pause before opening</b>: a breathing countdown before distracting apps open.</li>
+<li><b>Usage purposes</b>: see how much of your ChatGPT or YouTube time was studying, working or killing time.</li>
+<li><b>Focus now</b> and a Quick Settings tile.</li>
+<li><b>Stay Off Your Phone</b>: lock everything except calls and up to 3 apps, with a pinned timer.</li>
+<li><b>Statistics</b>: real screen time, unlocks, blocks, 7-day chart, daily goal and streak.</li>
+<li><b>Hidden notifications</b> from blocked apps until the block ends.</li>
+<li><b>Strict Mode</b>: rules can only get stricter and screens that could disable Enclosed are closed.</li>
+<li>Optional <b>Device Owner</b> mode for maximum shielding.</li>
+<li>Available in English, Portuguese, Spanish, Chinese, Hindi, French, Arabic, Bengali, Russian and Urdu.</li>
+</ul>
+<p>Enclosed uses the Accessibility service only to detect the app in the foreground, read the address bar of supported browsers to block the websites you chose, and protect its settings during Strict Mode. This data is never stored or sent anywhere.</p>
