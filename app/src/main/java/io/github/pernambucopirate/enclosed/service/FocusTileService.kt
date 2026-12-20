@@ -1,5 +1,6 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 package io.github.pernambucopirate.enclosed.service
+\nimport android.os.Build
 
 import io.github.pernambucopirate.enclosed.R
 import io.github.pernambucopirate.enclosed.i18n.Loc
