@@ -120,7 +120,7 @@ Para assinar lá, cadastre os secrets `ENCLOSED_KEYSTORE_BASE64`, `ENCLOSED_KEYS
 
 ## Apoie o projeto
 
-Eu criei esse projeto para mim e, após usá-lo, decidi compartilhar com os outros. Obrigado por usá-lo.
+Eu criei esse projeto para mim e, após usá-lo, decidi compartilhá-lo com os outros. Obrigado por usá-lo.
 
 - ☕ [Ko-fi](https://ko-fi.com/pernambucopirate)
 - 🇧🇷 Pix: `7794a7c2-b1c8-4f7a-af95-3ae05116a46c`
