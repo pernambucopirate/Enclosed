@@ -19,6 +19,23 @@ um **Modo Rígido** feito para não ser desligado num impulso.
 - 🌍 **10 idiomas:** English, Português, Español, 中文（简体）, हिन्दी, Français, العربية, বাংলা, Русский, اردو.
 - 🌑 Interface Material 3 em preto profundo (AMOLED), com as cores do sistema (Android 12+).
 
+## Capturas de tela
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/01-home.png" width="200" alt="Tela inicial"><br><sub>Início: status da proteção, regras e foco</sub></td>
+<td align="center"><img src="docs/screenshots/02-statistics.png" width="200" alt="Tela de estatísticas"><br><sub>Estatísticas: hoje e últimos 7 dias</sub></td>
+<td align="center"><img src="docs/screenshots/03-statistics-details.png" width="200" alt="Detalhes das estatísticas"><br><sub>Objetivos de uso, meta e apps mais usados</sub></td>
+<td align="center"><img src="docs/screenshots/04-strict-mode.png" width="200" alt="Tela do Modo Rígido"><br><sub>Modo Rígido, com escolha de duração</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/05-usage-purposes.png" width="200" alt="Tela de objetivos de uso"><br><sub>Objetivos de uso: o que fazer ao abrir os apps</sub></td>
+<td align="center"><img src="docs/screenshots/06-blocking-period.png" width="200" alt="Tela de bloqueio"><br><sub>Tela de bloqueio quando uma regra está ativa</sub></td>
+<td align="center"><img src="docs/screenshots/07-stay-off-phone.png" width="200" alt="Tela Fique Fora do Celular"><br><sub>Fique Fora do Celular, com cronômetro fixo</sub></td>
+<td></td>
+</tr>
+</table>
+
 ## Recursos
 
 | | |
@@ -120,7 +137,7 @@ Para assinar lá, cadastre os secrets `ENCLOSED_KEYSTORE_BASE64`, `ENCLOSED_KEYS
 
 ## Apoie o projeto
 
-Eu criei esse projeto para mim e, após usá-lo, decidi compartilhá-lo com os outros. Obrigado por usá-lo.
+Eu criei esse projeto para mim e, após usá-lo, decidi compartilhar com os outros. Obrigado por usá-lo.
 
 - ☕ [Ko-fi](https://ko-fi.com/pernambucopirate)
 - 🇧🇷 Pix: `7794a7c2-b1c8-4f7a-af95-3ae05116a46c`

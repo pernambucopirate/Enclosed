@@ -19,6 +19,23 @@ and **blocking periods** — with focus sessions, a "stay off your phone" mode, 
 - 🌍 **10 languages:** English, Português, Español, 中文（简体）, हिन्दी, Français, العربية, বাংলা, Русский, اردو.
 - 🌑 Pure black (AMOLED) Material 3 interface with your system colors (Android 12+).
 
+## Screenshots
+
+<table>
+<tr>
+<td align="center"><img src="docs/screenshots/01-home.png" width="200" alt="Home screen"><br><sub>Home: protection status, rules and focus</sub></td>
+<td align="center"><img src="docs/screenshots/02-statistics.png" width="200" alt="Statistics screen"><br><sub>Statistics: today and the last 7 days</sub></td>
+<td align="center"><img src="docs/screenshots/03-statistics-details.png" width="200" alt="Statistics details"><br><sub>Usage by purpose, goal and most used apps</sub></td>
+<td align="center"><img src="docs/screenshots/04-strict-mode.png" width="200" alt="Strict Mode screen"><br><sub>Strict Mode, with duration choice</sub></td>
+</tr>
+<tr>
+<td align="center"><img src="docs/screenshots/05-usage-purposes.png" width="200" alt="Usage purposes screen"><br><sub>Usage purposes: what you're going to do when opening apps</sub></td>
+<td align="center"><img src="docs/screenshots/06-blocking-period.png" width="200" alt="Blocking screen"><br><sub>Blocking screen when a rule is active</sub></td>
+<td align="center"><img src="docs/screenshots/07-stay-off-phone.png" width="200" alt="Stay Off Your Phone screen"><br><sub>Stay Off Your Phone, with the pinned timer</sub></td>
+<td></td>
+</tr>
+</table>
+
 ## Features
 
 | | |
